@@ -1,0 +1,85 @@
+{
+  "_aciklama": "MEB programına göre konu listesi. Yeni sınıf/ders eklemek için bu dosyayı düzenleyip `python3 supabase/build_seed.py` çalıştırın. grade: sınıf, exam: LGS/TYT/AYT.",
+  "gruplar": [
+    {
+      "grade": 8, "exam": "LGS", "subject": "Matematik",
+      "konular": ["Çarpanlar ve Katlar", "Üslü İfadeler", "Kareköklü İfadeler", "Veri Analizi", "Basit Olayların Olma Olasılığı", "Cebirsel İfadeler ve Özdeşlikler", "Doğrusal Denklemler", "Eşitsizlikler", "Üçgenler", "Eşlik ve Benzerlik", "Dönüşüm Geometrisi", "Geometrik Cisimler"]
+    },
+    {
+      "grade": 8, "exam": "LGS", "subject": "Fen Bilimleri",
+      "konular": ["Mevsimler ve İklim", "DNA ve Genetik Kod", "Basınç", "Madde ve Endüstri", "Basit Makineler", "Enerji Dönüşümleri ve Çevre Bilimi", "Elektrik Yükleri ve Elektrik Enerjisi"]
+    },
+    {
+      "grade": 8, "exam": "LGS", "subject": "Türkçe",
+      "konular": ["Sözcükte Anlam", "Cümlede Anlam", "Paragrafta Anlam", "Fiilimsiler", "Cümlenin Ögeleri", "Fiillerde Çatı", "Cümle Türleri", "Yazım Kuralları", "Noktalama İşaretleri", "Anlatım Bozuklukları", "Söz Sanatları", "Metin Türleri", "Sözel Mantık ve Görsel Okuma"]
+    },
+    {
+      "grade": 8, "exam": "LGS", "subject": "T.C. İnkılap Tarihi ve Atatürkçülük",
+      "konular": ["Bir Kahraman Doğuyor", "Millî Uyanış: Bağımsızlık Yolunda Atılan Adımlar", "Millî Bir Destan: Ya İstiklal Ya Ölüm!", "Atatürkçülük ve Çağdaşlaşan Türkiye", "Demokratikleşme Çabaları", "Atatürk Dönemi Türk Dış Politikası", "Atatürk'ün Ölümü ve Sonrası"]
+    },
+    {
+      "grade": 8, "exam": "LGS", "subject": "Din Kültürü ve Ahlak Bilgisi",
+      "konular": ["Kader İnancı", "Zekât ve Sadaka", "Din ve Hayat", "Hz. Muhammed'in Örnekliği", "Kur'an-ı Kerim ve Özellikleri"]
+    },
+    {
+      "grade": 8, "exam": "LGS", "subject": "İngilizce",
+      "konular": ["Friendship", "Teen Life", "In the Kitchen", "On the Phone", "The Internet", "Adventures", "Tourism", "Chores", "Science", "Natural Forces"]
+    },
+    {
+      "exam": "TYT", "subject": "Türkçe",
+      "konular": ["Sözcükte Anlam", "Cümlede Anlam", "Paragraf", "Ses Bilgisi", "Yazım Kuralları", "Noktalama İşaretleri", "Sözcük Yapısı", "Sözcük Türleri", "Fiiller (Kip, Kişi, Yapı)", "Fiilimsiler", "Cümlenin Ögeleri", "Cümle Türleri", "Anlatım Bozuklukları"]
+    },
+    {
+      "exam": "TYT", "subject": "Matematik",
+      "konular": ["Temel Kavramlar", "Sayı Basamakları", "Bölme ve Bölünebilme", "EBOB - EKOK", "Rasyonel Sayılar", "Basit Eşitsizlikler", "Mutlak Değer", "Üslü Sayılar", "Köklü Sayılar", "Çarpanlara Ayırma", "Oran - Orantı", "Denklem Çözme", "Sayı ve Kesir Problemleri", "Yaş Problemleri", "Yüzde, Kâr-Zarar Problemleri", "Hareket Problemleri", "Kümeler", "Mantık", "Fonksiyonlar", "Permütasyon - Kombinasyon", "Olasılık", "Veri ve İstatistik", "Polinomlar", "İkinci Dereceden Denklemler"]
+    },
+    {
+      "exam": "TYT", "subject": "Geometri",
+      "konular": ["Doğruda ve Üçgende Açılar", "Dik Üçgen ve Pisagor", "Üçgende Alan", "Üçgende Benzerlik", "Açıortay ve Kenarortay", "Çokgenler", "Dörtgenler", "Çember ve Daire", "Katı Cisimler", "Noktanın ve Doğrunun Analitiği"]
+    },
+    {
+      "exam": "TYT", "subject": "Fizik",
+      "konular": ["Fizik Bilimine Giriş", "Madde ve Özellikleri", "Hareket ve Kuvvet", "İş, Güç ve Enerji", "Isı, Sıcaklık ve Genleşme", "Elektrostatik", "Elektrik Akımı ve Devreler", "Manyetizma", "Basınç ve Kaldırma Kuvveti", "Dalgalar", "Optik"]
+    },
+    {
+      "exam": "TYT", "subject": "Kimya",
+      "konular": ["Kimya Bilimi", "Atom ve Periyodik Sistem", "Kimyasal Türler Arası Etkileşimler", "Maddenin Halleri", "Doğa ve Kimya", "Kimyanın Temel Kanunları", "Mol Kavramı", "Kimyasal Tepkimeler", "Karışımlar", "Asitler, Bazlar ve Tuzlar", "Kimya Her Yerde"]
+    },
+    {
+      "exam": "TYT", "subject": "Biyoloji",
+      "konular": ["Canlıların Ortak Özellikleri", "Canlıların Temel Bileşenleri", "Hücre ve Organeller", "Hücre Zarından Madde Geçişi", "Canlıların Sınıflandırılması", "Mitoz ve Eşeysiz Üreme", "Mayoz ve Eşeyli Üreme", "Kalıtım", "Ekosistem Ekolojisi", "Güncel Çevre Sorunları"]
+    },
+    {
+      "exam": "TYT", "subject": "Tarih",
+      "konular": ["Tarih ve Zaman", "İnsanlığın İlk Dönemleri", "İlk ve Orta Çağlarda Türk Dünyası", "İslam Medeniyetinin Doğuşu", "Türklerin İslamiyet'i Kabulü ve İlk Türk-İslam Devletleri", "Beylikten Devlete Osmanlı", "Dünya Gücü Osmanlı", "Değişim Çağında Avrupa ve Osmanlı", "Uluslararası İlişkilerde Denge Stratejisi", "20. Yüzyıl Başlarında Osmanlı Devleti", "Millî Mücadele", "Atatürkçülük ve Türk İnkılabı"]
+    },
+    {
+      "exam": "TYT", "subject": "Coğrafya",
+      "konular": ["Doğa ve İnsan", "Dünya'nın Şekli ve Hareketleri", "Harita Bilgisi", "İklim Bilgisi", "Yerin Şekillenmesi", "Nüfus ve Yerleşme", "Ekonomik Faaliyetler", "Bölgeler ve Ülkeler", "Doğal Afetler"]
+    },
+    {
+      "exam": "TYT", "subject": "Felsefe",
+      "konular": ["Felsefeyi Tanıma", "Bilgi Felsefesi", "Varlık Felsefesi", "Ahlak Felsefesi", "Sanat Felsefesi", "Din Felsefesi", "Siyaset Felsefesi", "Bilim Felsefesi"]
+    },
+    {
+      "exam": "AYT", "subject": "Matematik",
+      "konular": ["Fonksiyonlar", "Polinomlar", "İkinci Dereceden Denklem ve Eşitsizlikler", "Parabol", "Trigonometri", "Logaritma", "Diziler", "Limit ve Süreklilik", "Türev", "İntegral"]
+    },
+    {
+      "exam": "AYT", "subject": "Fizik",
+      "konular": ["Vektörler", "Bağıl Hareket", "Newton'un Hareket Yasaları", "Atışlar", "İtme ve Çizgisel Momentum", "Tork ve Denge", "Çembersel Hareket", "Basit Harmonik Hareket", "Elektrik Alan ve Potansiyel", "Manyetizma ve Elektromanyetik İndüksiyon", "Alternatif Akım ve Transformatörler", "Dalga Mekaniği", "Modern Fizik"]
+    },
+    {
+      "exam": "AYT", "subject": "Kimya",
+      "konular": ["Modern Atom Teorisi", "Gazlar", "Sıvı Çözeltiler ve Çözünürlük", "Kimyasal Tepkimelerde Enerji", "Kimyasal Tepkimelerde Hız", "Kimyasal Denge", "Asit-Baz Dengesi", "Çözünürlük Dengesi", "Kimya ve Elektrik", "Karbon Kimyasına Giriş", "Organik Bileşikler"]
+    },
+    {
+      "exam": "AYT", "subject": "Biyoloji",
+      "konular": ["Sinir Sistemi", "Endokrin Sistem", "Duyu Organları", "Destek ve Hareket Sistemi", "Sindirim Sistemi", "Dolaşım ve Bağışıklık Sistemi", "Solunum Sistemi", "Boşaltım Sistemi", "Üreme Sistemi ve Embriyonik Gelişim", "Genden Proteine", "Fotosentez ve Kemosentez", "Hücresel Solunum", "Bitki Biyolojisi", "Komünite ve Popülasyon Ekolojisi"]
+    },
+    {
+      "exam": "AYT", "subject": "Türk Dili ve Edebiyatı",
+      "konular": ["Şiir Bilgisi", "Söz Sanatları", "İslamiyet Öncesi Türk Edebiyatı", "Halk Edebiyatı", "Divan Edebiyatı", "Tanzimat Edebiyatı", "Servet-i Fünun ve Fecr-i Âti", "Millî Edebiyat", "Cumhuriyet Dönemi Türk Edebiyatı", "Edebî Akımlar"]
+    }
+  ]
+}

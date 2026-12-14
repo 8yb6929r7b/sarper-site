@@ -1,0 +1,76 @@
+{
+  "_aciklama": "Elle yazılmış konu özetleri ve örnek sorular. Anahtar: 'grup|ders|konu' (grup = sınıf numarası ya da TYT/AYT). Yapay zekâ anahtarı tanımlıysa eksik konular otomatik doldurulur.",
+  "ozetler": {
+    "8|Matematik|Çarpanlar ve Katlar": {
+      "summary": "Bir doğal sayıyı kalansız bölen sayılara o sayının çarpanları (bölenleri) denir. Her doğal sayı asal çarpanlarının çarpımı biçiminde tek türlü yazılabilir. İki sayının ortak bölenlerinin en büyüğü EBOB, ortak katlarının en küçüğü EKOK'tur. Ortak böleni yalnızca 1 olan sayılara aralarında asal sayılar denir.",
+      "key_points": ["Asal çarpanlara ayırmada bölen listesi ya da çarpan ağacı kullanılır.", "EBOB: ortak asal çarpanların en küçük üslüleri çarpılır.", "EKOK: tüm asal çarpanların en büyük üslüleri çarpılır.", "a·b = EBOB(a,b)·EKOK(a,b)", "Parçalara ayırma / eşit gruplama → EBOB; aynı anda buluşma / tekrar etme → EKOK."]
+    },
+    "8|Matematik|Üslü İfadeler": {
+      "summary": "aⁿ ifadesi a sayısının n kez kendisiyle çarpımıdır. Sıfırdan farklı her sayının sıfırıncı kuvveti 1'dir; negatif üs, sayının çarpmaya göre tersini verir. Çok büyük ve çok küçük sayılar bilimsel gösterimle a·10ⁿ (1 ≤ |a| < 10) biçiminde yazılır.",
+      "key_points": ["aᵐ·aⁿ = aᵐ⁺ⁿ, aᵐ:aⁿ = aᵐ⁻ⁿ", "(aᵐ)ⁿ = aᵐ·ⁿ, (a·b)ⁿ = aⁿ·bⁿ", "a⁻ⁿ = 1/aⁿ", "Negatif sayının çift kuvveti pozitif, tek kuvveti negatiftir.", "Bilimsel gösterimde katsayı 1 ile 10 arasında olmalıdır."]
+    },
+    "8|Matematik|Kareköklü İfadeler": {
+      "summary": "Karesi a olan negatif olmayan sayıya a'nın karekökü denir ve √a ile gösterilir. Tam kare sayıların karekökü doğal sayıdır; tam kare olmayanların karekökü iki ardışık doğal sayı arasında yer alır. Kareköklü ifadeler a√b biçimine getirilerek toplanır, çarpılır ve bölünür.",
+      "key_points": ["√(a·b) = √a·√b, √(a/b) = √a/√b", "a√b = √(a²·b)", "Toplama/çıkarmada yalnızca kök içleri aynı olanlar birleştirilir.", "Paydayı kökten kurtarmak için pay ve payda aynı kökle çarpılır.", "Rasyonel ve irrasyonel sayılar birlikte gerçek sayıları oluşturur."]
+    },
+    "8|Matematik|Veri Analizi": {
+      "summary": "Toplanan veriler tablo, sütun, çizgi ve daire grafikleriyle gösterilir. Aynı veri farklı grafiklerle ifade edilebilir; amaca uygun grafik seçilir. Sorular çoğunlukla grafikten bilgi okuma, grafikler arası dönüşüm ve yorumlamaya dayanır.",
+      "key_points": ["Daire grafiğinde merkez açı = (parça / bütün) · 360°", "Çizgi grafiği zamana bağlı değişimi gösterir.", "Sütun grafiği kategorileri karşılaştırır.", "Grafiğin ölçeğine ve eksen başlangıcına dikkat edilmelidir."]
+    },
+    "8|Matematik|Basit Olayların Olma Olasılığı": {
+      "summary": "Bir deneyin tüm olası sonuçlarına örnek uzay denir. Bir olayın olma olasılığı, istenen durum sayısının tüm durum sayısına oranıdır ve 0 ile 1 arasındadır. Olasılığı 0 olan olay imkânsız, 1 olan olay kesin olaydır.",
+      "key_points": ["P(A) = istenen çıktı sayısı / tüm çıktı sayısı", "0 ≤ P(A) ≤ 1", "Bir olayın olma ve olmama olasılıkları toplamı 1'dir.", "Eş olasılıklı olaylarda her çıktının olasılığı eşittir."]
+    },
+    "8|Matematik|Cebirsel İfadeler ve Özdeşlikler": {
+      "summary": "Değişken içeren ifadelere cebirsel ifade denir. Cebirsel ifadeler çarpılırken dağılma özelliği kullanılır. Değişkenin her değeri için doğru olan eşitliklere özdeşlik denir; tam kare ve iki kare farkı özdeşlikleri çarpanlara ayırmada sıkça kullanılır.",
+      "key_points": ["(a+b)² = a² + 2ab + b²", "(a−b)² = a² − 2ab + b²", "a² − b² = (a−b)(a+b)", "Ortak çarpan parantezine alma çarpanlara ayırmanın ilk adımıdır.", "Alan modelleri özdeşlikleri görselleştirmeye yardım eder."]
+    },
+    "8|Matematik|Doğrusal Denklemler": {
+      "summary": "Birinci dereceden bir bilinmeyenli denklemler eşitliğin korunumu ile çözülür. İki değişkenli doğrusal denklemlerin grafiği koordinat düzleminde bir doğrudur. Doğrunun eğimi, dikey değişimin yatay değişime oranıdır; y = mx + n biçiminde m eğimi gösterir.",
+      "key_points": ["Eğim m = (y₂ − y₁) / (x₂ − x₁)", "Yukarı doğru eğik doğrunun eğimi pozitif, aşağı doğru eğik olanınki negatiftir.", "x eksenine paralel doğrunun eğimi 0'dır.", "Gerçek hayat problemleri (tarife, dolum) doğrusal ilişkiyle modellenir."]
+    },
+    "8|Matematik|Eşitsizlikler": {
+      "summary": "<, >, ≤, ≥ sembolleriyle kurulan ifadelere eşitsizlik denir. Birinci dereceden bir bilinmeyenli eşitsizlikler denklem gibi çözülür; ancak her iki taraf negatif bir sayıyla çarpılır ya da bölünürse eşitsizlik yön değiştirir. Çözüm kümesi sayı doğrusunda gösterilir.",
+      "key_points": ["Negatif sayıyla çarpma/bölmede yön değişir.", "Sayı doğrusunda < ve > için içi boş, ≤ ve ≥ için içi dolu daire kullanılır.", "\"En az\" ≥, \"en fazla\" ≤ anlamına gelir."]
+    },
+    "8|Matematik|Üçgenler": {
+      "summary": "Üçgende kenarortay, açıortay ve yükseklik temel yardımcı elemanlardır. Herhangi iki kenarın uzunlukları toplamı üçüncü kenardan büyük, farkı küçüktür (üçgen eşitsizliği). Dik üçgende dik kenarların karelerinin toplamı hipotenüsün karesine eşittir (Pisagor bağıntısı).",
+      "key_points": ["|b − c| < a < b + c", "Büyük açı karşısında büyük kenar bulunur.", "a² + b² = c² (c hipotenüs)", "Pisagor üçlüleri: 3-4-5, 5-12-13, 8-15-17", "Üçgen çizimi için gerekli elemanlar: 3 kenar; 2 kenar ve aradaki açı; 1 kenar ve iki yanındaki açılar."]
+    },
+    "8|Matematik|Eşlik ve Benzerlik": {
+      "summary": "Karşılıklı açıları eşit ve karşılıklı kenarları orantılı olan şekiller benzerdir; oran 1 ise şekiller eştir. Benzer çokgenlerde kenarlar arasındaki orana benzerlik oranı denir.",
+      "key_points": ["Eş şekiller: aynı biçim ve aynı büyüklük.", "Benzer şekiller: aynı biçim, orantılı büyüklük.", "Benzerlik oranı k ise çevreler oranı da k'dır.", "Gölge ve kat planı soruları benzerlikle çözülür."]
+    },
+    "8|Matematik|Dönüşüm Geometrisi": {
+      "summary": "Öteleme, yansıma ve dönme şeklin biçimini ve büyüklüğünü değiştirmez. Ötelemede şekil belirli yönde kaydırılır; yansımada bir doğruya göre simetriği alınır. Ardışık dönüşümlerde sıranın önemi vardır.",
+      "key_points": ["x eksenine göre yansıma: (x, y) → (x, −y)", "y eksenine göre yansıma: (x, y) → (−x, y)", "Ötelemede koordinatlara kaydırma miktarları eklenir.", "Yansımada şeklin yönü (sağ-sol) ters döner."]
+    },
+    "8|Matematik|Geometrik Cisimler": {
+      "summary": "Prizmalar, piramitler, silindir ve koni temel geometrik cisimlerdir. Dik prizma ve silindirin hacmi taban alanı ile yüksekliğin çarpımıdır. Koninin açınımı bir daire ve bir daire diliminden oluşur.",
+      "key_points": ["Prizma/silindir hacmi V = taban alanı · yükseklik", "Silindir yanal alanı = 2πr·h", "Silindir yüzey alanı = 2πr² + 2πr·h", "Piramit ve koninin yüksekliği, tepe noktasından tabana inen dikmedir."]
+    }
+  },
+  "sorular": [
+    {"konu": "8|Matematik|Çarpanlar ve Katlar", "kind": "test", "difficulty": 2, "stem": "Bir manav 84 elma ve 60 armudu, her kasada yalnızca bir tür meyve ve eşit sayıda meyve olacak biçimde kasalara yerleştirecektir. En az kaç kasa kullanılır?", "choices": ["10", "12", "14", "24"], "answer": "B", "explanation": "EBOB(84, 60) = 12 meyve her kasaya konur. 84/12 + 60/12 = 7 + 5 = 12 kasa."},
+    {"konu": "8|Matematik|Üslü İfadeler", "kind": "test", "difficulty": 2, "stem": "(2⁵ · 2⁻³) : 2⁻¹ işleminin sonucu kaçtır?", "choices": ["2", "4", "8", "16"], "answer": "C", "explanation": "2⁵·2⁻³ = 2². 2² : 2⁻¹ = 2³ = 8."},
+    {"konu": "8|Matematik|Kareköklü İfadeler", "kind": "test", "difficulty": 2, "stem": "√48 + √27 − √12 işleminin sonucu kaçtır?", "choices": ["3√3", "5√3", "7√3", "9√3"], "answer": "B", "explanation": "4√3 + 3√3 − 2√3 = 5√3."},
+    {"konu": "8|Matematik|Veri Analizi", "kind": "test", "difficulty": 1, "stem": "Bir sınıftaki 36 öğrencinin 9'u gözlüklüdür. Bu veri daire grafiğinde gösterilirse gözlüklü öğrencilere ait daire diliminin merkez açısı kaç derece olur?", "choices": ["45", "60", "90", "120"], "answer": "C", "explanation": "9/36 = 1/4. 360° · 1/4 = 90°."},
+    {"konu": "8|Matematik|Basit Olayların Olma Olasılığı", "kind": "test", "difficulty": 1, "stem": "İçinde 4 kırmızı, 5 mavi ve 3 yeşil top bulunan bir torbadan rastgele bir top çekiliyor. Çekilen topun mavi olmama olasılığı kaçtır?", "choices": ["5/12", "1/2", "7/12", "2/3"], "answer": "C", "explanation": "Mavi olmayan top sayısı 7, toplam 12. Olasılık 7/12."},
+    {"konu": "8|Matematik|Cebirsel İfadeler ve Özdeşlikler", "kind": "test", "difficulty": 2, "stem": "a − b = 3 ve a · b = 10 olduğuna göre a² + b² kaçtır?", "choices": ["19", "26", "29", "39"], "answer": "C", "explanation": "(a−b)² = a² − 2ab + b² ⇒ 9 = a² + b² − 20 ⇒ a² + b² = 29."},
+    {"konu": "8|Matematik|Doğrusal Denklemler", "kind": "test", "difficulty": 2, "stem": "A(1, 2) ve B(3, 8) noktalarından geçen doğrunun eğimi kaçtır?", "choices": ["2", "3", "4", "6"], "answer": "B", "explanation": "m = (8 − 2)/(3 − 1) = 6/2 = 3."},
+    {"konu": "8|Matematik|Eşitsizlikler", "kind": "test", "difficulty": 2, "stem": "−2x + 5 ≥ −7 eşitsizliğini sağlayan en büyük tam sayı kaçtır?", "choices": ["5", "6", "7", "8"], "answer": "B", "explanation": "−2x ≥ −12 ⇒ x ≤ 6 (negatife bölünce yön değişir). En büyük tam sayı 6."},
+    {"konu": "8|Matematik|Üçgenler", "kind": "test", "difficulty": 2, "stem": "Kenar uzunlukları 5 cm, 9 cm ve x cm olan bir üçgende x'in alabileceği kaç farklı tam sayı değeri vardır?", "choices": ["7", "8", "9", "10"], "answer": "C", "explanation": "9 − 5 < x < 9 + 5 ⇒ 4 < x < 14 ⇒ x ∈ {5,…,13}: 9 değer."},
+    {"konu": "8|Matematik|Eşlik ve Benzerlik", "kind": "test", "difficulty": 2, "stem": "Boyu 1,5 m olan bir öğrencinin gölgesi 2 m iken, aynı anda bir ağacın gölgesi 12 m'dir. Ağacın boyu kaç metredir?", "choices": ["8", "9", "10", "16"], "answer": "B", "explanation": "1,5/2 = h/12 ⇒ h = 9 m."},
+    {"konu": "8|Matematik|Dönüşüm Geometrisi", "kind": "test", "difficulty": 1, "stem": "A(3, −2) noktasının y eksenine göre yansıması olan noktanın koordinatları nedir?", "choices": ["(3, 2)", "(−3, −2)", "(−3, 2)", "(−2, 3)"], "answer": "B", "explanation": "y eksenine göre yansımada x'in işareti değişir: (−3, −2)."},
+    {"konu": "8|Matematik|Geometrik Cisimler", "kind": "test", "difficulty": 2, "stem": "Taban yarıçapı 3 cm, yüksekliği 10 cm olan dik dairesel silindirin hacmi kaç cm³'tür? (π = 3 alınız.)", "choices": ["90", "180", "270", "300"], "answer": "C", "explanation": "V = π r² h = 3 · 9 · 10 = 270 cm³."},
+    {"konu": "8|Fen Bilimleri|Mevsimler ve İklim", "kind": "test", "difficulty": 2, "stem": "21 Haziran'da Kuzey Yarım Küre için aşağıdakilerden hangisi doğrudur?", "choices": ["En kısa gündüz yaşanır.", "Gece ile gündüz eşit olur.", "En uzun gündüz yaşanır.", "Güneş ışınları Oğlak Dönencesi'ne dik gelir."], "answer": "C", "explanation": "21 Haziran'da ışınlar Yengeç Dönencesi'ne dik gelir; Kuzey Yarım Küre'de en uzun gündüz yaşanır."},
+    {"konu": "8|Fen Bilimleri|DNA ve Genetik Kod", "kind": "test", "difficulty": 2, "stem": "Bir DNA molekülünde 300 adenin nükleotiti ve toplam 1000 nükleotit vardır. Bu DNA'daki guanin nükleotiti sayısı kaçtır?", "choices": ["200", "300", "400", "700"], "answer": "A", "explanation": "A = T = 300 ⇒ A + T = 600. G + C = 400, G = C = 200."},
+    {"konu": "8|Fen Bilimleri|Basınç", "kind": "test", "difficulty": 2, "stem": "Ağırlığı aynı olan bir tuğla, masaya farklı yüzeyleri üzerine konuluyor. Tuğlanın masaya uyguladığı basınç en çok hangi durumda olur?", "choices": ["En geniş yüzeyi üzerine konduğunda", "En dar yüzeyi üzerine konduğunda", "Her durumda eşittir", "Orta büyüklükteki yüzeyi üzerine konduğunda"], "answer": "B", "explanation": "Katı basıncı P = F/A. Kuvvet sabitken yüzey alanı en küçük olduğunda basınç en büyüktür."},
+    {"konu": "8|Fen Bilimleri|Madde ve Endüstri", "kind": "test", "difficulty": 2, "stem": "pH değeri 2 olan bir çözelti için aşağıdakilerden hangisi doğrudur?", "choices": ["Bazik özellik gösterir.", "Kırmızı turnusol kâğıdını maviye çevirir.", "Asidik özellik gösterir.", "Nötrdür."], "answer": "C", "explanation": "pH < 7 olan çözeltiler asidiktir; mavi turnusolü kırmızıya çevirir."},
+    {"konu": "8|Fen Bilimleri|Basit Makineler", "kind": "test", "difficulty": 2, "stem": "Basit makinelerle ilgili aşağıdakilerden hangisi her zaman doğrudur?", "choices": ["Kuvvetten kazanç sağlar.", "İşten kazanç sağlar.", "İşten kazanç sağlamaz.", "Yoldan kazanç sağlar."], "answer": "C", "explanation": "Basit makineler kuvvetten ya da yoldan kazanç sağlayabilir; ancak hiçbir basit makine işten kazanç sağlamaz."},
+    {"konu": "8|Fen Bilimleri|Enerji Dönüşümleri ve Çevre Bilimi", "kind": "test", "difficulty": 2, "stem": "Fotosentez sırasında aşağıdaki enerji dönüşümlerinden hangisi gerçekleşir?", "choices": ["Kimyasal enerji → ışık enerjisi", "Işık enerjisi → kimyasal enerji", "Isı enerjisi → hareket enerjisi", "Elektrik enerjisi → ışık enerjisi"], "answer": "B", "explanation": "Bitkiler güneş ışığındaki enerjiyi besin (glikoz) içinde kimyasal enerji olarak depolar."},
+    {"konu": "8|Fen Bilimleri|Elektrik Yükleri ve Elektrik Enerjisi", "kind": "test", "difficulty": 2, "stem": "Yün kumaşa sürtülen plastik bir çubuk negatif yükle yükleniyor. Bunun nedeni nedir?", "choices": ["Çubuktan kumaşa proton geçmesi", "Kumaştan çubuğa elektron geçmesi", "Çubuktan kumaşa elektron geçmesi", "Kumaştan çubuğa proton geçmesi"], "answer": "B", "explanation": "Sürtünmeyle yüklenmede yalnızca elektronlar yer değiştirir; elektron alan cisim negatif yüklenir."},
+    {"konu": "8|Matematik|Çarpanlar ve Katlar", "kind": "klasik", "difficulty": 2, "stem": "90 ve 126 sayılarının EBOB ve EKOK'unu asal çarpanlara ayırarak bulunuz.", "choices": null, "answer": "90 = 2·3²·5, 126 = 2·3²·7. EBOB = 2·3² = 18, EKOK = 2·3²·5·7 = 630.", "explanation": "Kontrol: 18 · 630 = 11340 = 90 · 126."},
+    {"konu": "8|Matematik|Doğrusal Denklemler", "kind": "klasik", "difficulty": 2, "stem": "Bir taksi açılışta 40 TL, her kilometre için 25 TL ücret alıyor. Ödenen ücret (y) ile gidilen yol (x) arasındaki ilişkiyi denklemle yazınız ve 12 km için ücreti bulunuz.", "choices": null, "answer": "y = 25x + 40; x = 12 için y = 340 TL.", "explanation": "Eğim km başına ücreti (25), sabit terim açılış ücretini (40) gösterir."}
+  ]
+}
