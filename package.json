@@ -1,0 +1,10 @@
+{
+  "name": "sarper-calisma-paketi",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "seed": "python3 supabase/build_seed.py"
+  }
+}
